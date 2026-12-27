@@ -1,0 +1,87 @@
+.agency-container {
+  width: 100%;
+  padding: 20px;
+}
+
+.agency-container h1 {
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.agency-container p {
+  color: #475569;
+}
+
+.agency-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agency-form label {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.agency-form input,
+.agency-form textarea {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  width: 100%;
+}
+
+.agency-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.agency-form button,
+.agency-card button {
+  padding: 11px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.saved-agencies {
+  margin-top: 35px;
+}
+
+.saved-agencies h2 {
+  margin-bottom: 20px;
+  color: #172554;
+}
+
+.agency-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin-bottom: 15px;
+  border-left: 5px solid #2563eb;
+}
+
+.agency-card h3 {
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+.agency-card p {
+  margin: 8px 0;
+}
+
+.agency-card .delete-agency {
+  background: #dc2626;
+  margin-left: 10px;
+}

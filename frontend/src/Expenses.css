@@ -1,0 +1,75 @@
+.expense-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+}
+
+.expense-container h1 {
+  text-align: center;
+  color: #172554;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.expense-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.expense-container input,
+.expense-container select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  background: #ffffff;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.expense-container button {
+  background: #2563eb;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.expense-container button:hover {
+  background: #1d4ed8;
+}
+.expense-card {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 5px solid #2563eb;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+
+.expense-card h3 {
+  color: #172554;
+  margin: 0 0 12px;
+}
+
+.expense-card p {
+  color: #334155;
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.expense-container h2 {
+  color: #172554;
+  margin-top: 30px;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 10px;
+}
