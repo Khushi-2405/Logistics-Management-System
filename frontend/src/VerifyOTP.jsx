@@ -10,7 +10,7 @@ function VerifyOTP({ email, onVerified, onBack }) {
 
     try {
       const res = await axios.post(
-        "https://YOUR-RENDER-URL.onrender.com/api/auth/verify-otp",
+        "https://logistics-management-system-1-yizp.onrender.com/api/auth/verify-otp",
         { email, otp }
       );
 

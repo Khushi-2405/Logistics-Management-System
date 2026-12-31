@@ -13,7 +13,7 @@ function Register({ onBack }) {
 
     try {
       const res = await axios.post(
-        "https://YOUR-RENDER-URL.onrender.com/api/auth/register",
+        "https://logistics-management-system-1-yizp.onrender.com/api/auth/register",
         { name, email, password }
       );
 
