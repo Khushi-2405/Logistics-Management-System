@@ -11,7 +11,7 @@ function Agencies() {
   const [agencies, setAgencies] = useState([]);
   const [editingID, setEditingID] = useState(null);
 
-  const API = "http://10.74.220.33:5000/api/agencies";
+  const API = "https://logistics-management-system-1-ydzp.onrender.com/api/agencies";
 
   const fetchAgencies = async () => {
     try {

@@ -16,7 +16,7 @@ function Payments() {
   const fetchPayments = async () => {
     try {
       const res = await axios.get(
-        "http://10.74.220.33:5000/api/payments"
+        "https://logistics-management-system-1-ydzp-.onrender.com/api/payments"
       );
       setPayments(res.data);
     } catch (error) {
@@ -25,7 +25,7 @@ function Payments() {
   };
 
   useEffect(() => {
-    axios.get("http://10.74.220.33:5000/api/trips")
+    axios.get("https://logistics-management-system-1-ydzp-.onrender.com/api/trips")
       .then((res) => setTrips(res.data))
       .catch((error) => console.log(error));
 
@@ -60,13 +60,13 @@ function Payments() {
     try {
       if (editingId) {
         await axios.put(
-          `http://10.74.220.33:5000/api/payments/${editingId}`,
+          `https://logistics-management-system-1-ydzp-.onrender.com/api/payments/${editingId}`,
           data
         );
         alert("Payment updated successfully!");
       } else {
         await axios.post(
-          "http://10.74.220.33:5000/api/payments",
+          "https://logistics-management-system-1-ydzp-.onrender.com/api/payments",
           data
         );
         alert("Payment added successfully!");
@@ -94,7 +94,7 @@ function Payments() {
 
     try {
       await axios.delete(
-        `http://10.74.220.33:5000/api/payments/${id}`
+        `https://logistics-management-system-1-ydzp-.onrender.com/api/payments/${id}`
       );
 
       if (editingId === id) resetForm();

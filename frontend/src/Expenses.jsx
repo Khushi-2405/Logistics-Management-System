@@ -14,7 +14,7 @@ function Expenses() {
   const fetchExpenses = async () => {
     try {
       const res = await axios.get(
-        "http://10.74.220.33:5000/api/expenses"
+        "https://logistics-management-system-1-ydzp-.onrender.com/api/expenses"
       );
       setExpenses(res.data);
     } catch (error) {
@@ -23,7 +23,7 @@ function Expenses() {
   };
 
   useEffect(() => {
-    axios.get("http://10.74.220.33:5000/api/trips")
+    axios.get("https://logistics-management-system-1-ydzp-.onrender.com/api/trips")
       .then((res) => setTrips(res.data))
       .catch((error) => console.log(error));
 
@@ -51,13 +51,13 @@ function Expenses() {
     try {
       if (editingId) {
         await axios.put(
-          `http://10.74.220.33:5000/api/expenses/${editingId}`,
+          `https://logistics-management-system-1-ydzp-.onrender.com/api/expenses/${editingId}`,
           data
         );
         alert("Expense updated successfully!");
       } else {
         await axios.post(
-          "http://10.74.220.33:5000/api/expenses",
+          "https://logistics-management-system-1-ydzp-.onrender.com/api/expenses",
           data
         );
         alert("Expense added successfully!");
@@ -68,7 +68,7 @@ function Expenses() {
     
 } catch (error) {
   console.log("Expense update error:", error.message);
-  res.status(400).json({ message: error.message });
+  alert("Unable to save expense");
 }
 
   };
@@ -86,7 +86,7 @@ function Expenses() {
 
     try {
       await axios.delete(
-        `http://10.74.220.33:5000/api/expenses/${id}`
+        `https://logistics-management-system-1-ydzp-.onrender.com/api/expenses/${id}`
       );
       if (editingId === id) resetForm();
       alert("Expense deleted successfully!");

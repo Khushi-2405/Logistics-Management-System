@@ -29,13 +29,13 @@ const [pendingPayment, setPendingPayment] = useState(0);
     try {
     const [vehicleRes, driverRes, tripRes, agencyRes, depotRes, expenseRes, paymentRes] = await Promise.all([
 
-  axios.get("http://10.74.220.33:5000/api/vehicles"),
-  axios.get("http://10.74.220.33:5000/api/drivers"),
-  axios.get("http://10.74.220.33:5000/api/trips"),
-  axios.get("http://10.74.220.33:5000/api/agencies"),
-  axios.get("http://10.74.220.33:5000/api/depots"),
-axios.get("http://10.74.220.33:5000/api/expenses"),
-axios.get("http://10.74.220.33:5000/api/payments")
+  axios.get("https://YOUR-RENDER-URL.onrender.com/api/vehicles"),
+  axios.get("https://YOUR-RENDER-URL.onrender.com/api/drivers"),
+  axios.get("https://YOUR-RENDER-URL.onrender.com/api/trips"),
+  axios.get("https://YOUR-RENDER-URL.onrender.com/api/agencies"),
+  axios.get("https://YOUR-RENDER-URL.onrender.com/api/depots"),
+axios.get("https://YOUR-RENDER-URL.onrender.com/api/expenses"),
+axios.get("https://YOUR-RENDER-URL.onrender.com/api/payments")
 
 ]);
 

@@ -8,7 +8,7 @@ function Vehicles() {
   const [editingID, setEditingID] = useState(null);
 
 useEffect(() => {
-  fetch("http://10.74.220.33:5000/api/vehicles")
+  fetch("https://YOUR-RENDER-URL.onrender.com.com/api/vehicles")
     .then((response) => response.json())
     .then((data) => setVehicles(data))
     .catch((error) => console.log("Error:", error));
@@ -18,7 +18,7 @@ useEffect(() => {
   e.preventDefault();
 
   try {
-    const response = await fetch("http://10.74.220.33:5000/api/vehicles", {
+    const response = await fetch("https://YOUR-RENDER-URL.onrender.com.com/api/vehicles", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -36,7 +36,7 @@ useEffect(() => {
   setVehicleNumber("");
   setCapacity("");
 
-  const updatedResponse = await fetch("http://10.74.220.33:5000/api/vehicles");
+  const updatedResponse = await fetch("https://YOUR-RENDER-URL.onrender.com.com/api/vehicles");
   const updatedVehicles = await updatedResponse.json();
   setVehicles(updatedVehicles);
 }
@@ -58,7 +58,7 @@ async function handleEdit(vehicle) {
 
   try {
     const response = await fetch(
-      `http://10.74.220.33:5000/api/vehicles/${vehicle._id}`,
+      `https://YOUR-RENDER-URL.onrender.com.com/api/vehicles/${vehicle._id}`,
       {
         method: "PUT",
         headers: {
@@ -76,7 +76,7 @@ async function handleEdit(vehicle) {
     if (response.ok) {
       alert("Vehicle updated successfully!");
 
-      const updatedResponse = await fetch("http://10.74.220.33:5000/api/vehicles");
+      const updatedResponse = await fetch("https://YOUR-RENDER-URL.onrender.com.com/api/vehicles");
       const updatedVehicles = await updatedResponse.json();
       setVehicles(updatedVehicles);
     } else {
@@ -96,7 +96,7 @@ async function handleDelete(vehicle) {
 
   try {
     const response = await fetch(
-      `http://10.74.220.33:5000/api/vehicles/${vehicle._id}`,
+      `https://YOUR-RENDER-URL.onrender.com.com/api/vehicles/${vehicle._id}`,
       { method: "DELETE" }
     );
 

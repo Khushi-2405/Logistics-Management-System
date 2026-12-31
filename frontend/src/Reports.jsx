@@ -9,13 +9,13 @@ function Reports() {
 
 
   useEffect(() => {
-    axios.get("http://10.74.220.33:5000/api/trips")
+    axios.get("https://logistics-management-system-1-ydzp-.onrender.com/api/trips")
       .then((res) => setTrips(res.data))
       .catch((error) => console.log("Trip report error:", error));
-axios.get("http://10.74.220.33:5000/api/expenses")
+axios.get("https://logistics-management-system-1-ydzp-.onrender.com/api/expenses")
   .then((res) => setExpenses(res.data))
   .catch((error) => console.log("Expense report error:", error));
-  axios.get("http://10.74.220.33:5000/api/payments")
+  axios.get("https://logistics-management-system-1-ydzp-.onrender.com/api/payments")
   .then((res) => setPayments(res.data))
   .catch((error) => console.log("Payment report error:", error));
 

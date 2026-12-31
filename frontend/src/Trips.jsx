@@ -17,7 +17,7 @@ function Trips() {
   const [trips, setTrips] = useState([]);
   const [editingID, setEditingID] = useState(null);
 
-  const API = "http://10.74.220.33:5000/api";
+  const API = "https://logistics-management-system-1-ydzp.onrender.com/api";
 
   const fetchTrips = async () => {
     try {

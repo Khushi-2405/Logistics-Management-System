@@ -8,7 +8,7 @@ function Drivers() {
 const [drivers, setDrivers] = useState([]);
 
 useEffect(() => {
-  fetch("http://10.74.220.33:5000/api/drivers")
+  fetch("https://YOUR-RENDER-URL.onrender.com.com/api/drivers")
     .then((response) => response.json())
     .then((data) => setDrivers(data))
     .catch((error) => console.log("Driver list error:", error));
@@ -17,7 +17,7 @@ useEffect(() => {
   e.preventDefault();
 
   try {
-    const response = await fetch("http://10.74.220.33:5000/api/drivers", {
+    const response = await fetch("https://YOUR-RENDER-URL.onrender.com.com/api/drivers", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name, phone, licenseNumber })
@@ -34,7 +34,7 @@ useEffect(() => {
     setName("");
     setPhone("");
     setLicenseNumber("");
-const updatedResponse = await fetch("http://10.74.220.33:5000/api/drivers");
+const updatedResponse = await fetch("https://YOUR-RENDER-URL.onrender.com.com/api/drivers");
 const updatedDrivers = await updatedResponse.json();
 setDrivers(updatedDrivers);
 
@@ -54,7 +54,7 @@ async function handleEdit(driver) {
 
   try {
     const response = await fetch(
-      `http://10.74.220.33:5000/api/drivers/${driver._id}`,
+      `https://YOUR-RENDER-URL.onrender.com.com/api/drivers/${driver._id}`,
       {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
@@ -87,7 +87,7 @@ const handleDelete = async (id) => {
 
   try {
     await axios.delete(
-      `http://10.74.220.33:5000/api/drivers/${id}`
+      `https://YOUR-RENDER-URL.onrender.com.com/api/drivers/${id}`
     );
 
     setDrivers((prev) =>
